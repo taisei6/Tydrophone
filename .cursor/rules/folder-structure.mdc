@@ -1,0 +1,13 @@
+---
+description: 年別サブプロジェクトの制作フォルダ構造
+alwaysApply: true
+---
+
+# Folder structure
+
+- Create work under `<year>/<subproject>/` using `Subproject_template` as the template.
+- Put user-provided material in `sources/` and do not modify it unless explicitly requested.
+- Put unfinished Codex work in `work_in_progress/`.
+- Put completed deliverables in `outputs/`.
+- Put rejected ideas in `botu/` and superseded material in `archive/`.
+- Do not move existing files into this structure without explicit permission.

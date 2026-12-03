@@ -1,0 +1,11 @@
+---
+description: Tydrophone研究の保存・安全規則
+alwaysApply: true
+---
+
+# Research workflow
+
+- Keep raw experimental data immutable.
+- Record sources, units, conditions, and design rationale.
+- Keep large binary data outside Git and track its location in metadata.
+- Do not mix information from other research projects.

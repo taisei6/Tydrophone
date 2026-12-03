@@ -1,0 +1,11 @@
+---
+description: Slackのワークスペースと投稿に関する安全規則
+alwaysApply: true
+---
+
+# Slack safety
+
+- `InterfaceDesign`ではチャンネルを作成しない。
+- `InterfaceDesign`ではDM以外へ投稿しない。
+- どのワークスペースでも、DM以外への投稿は事前にユーザーの明示的な許可を得る。
+- 研究チャンネルの作成先は `Taisei-Codex` とする。
