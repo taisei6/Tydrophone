@@ -5,3 +5,10 @@
 *.mp4
 *.wav
 *.WAV
+*.aif
+*.AIF
+*.aiff
+*.AIFF
+
+# Mac が自動で作るフォルダの表示設定ファイル
+.DS_Store

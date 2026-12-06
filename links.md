@@ -1,6 +1,9 @@
 # External links
 
 - Notion:
+  - 関連研究調査（先行研究の調査ガイドラインの正本） https://app.notion.com/p/1730340af35282799064817811910a68
+  - Tydrophone 文献台帳（論文の一覧，翻訳・採否） https://app.notion.com/p/84b1a1b622d54543bb0ec765b961de46
+  - 全体スケジュール（Tydrophone の予定は「対象」で絞る） https://app.notion.com/p/3ca0340af35281ffa3b0d2188527c1b6
 - Google Sheets: 部品表（Tydrophone_BOM） https://docs.google.com/spreadsheets/d/1z2kERnFGIqGa2HafbYFx96HIaVXh_sivuOI_vtKCVZ8/edit
   - AIが読むとき：`curl -sL 'https://docs.google.com/spreadsheets/d/1z2kERnFGIqGa2HafbYFx96HIaVXh_sivuOI_vtKCVZ8/export?format=csv'`（リンクを知っている人は閲覧可にしてあるので、ログインなしで読める）
 - Slack: `#R-tydrophone`
